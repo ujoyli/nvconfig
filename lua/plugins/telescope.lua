@@ -15,6 +15,7 @@ return {
             { "<leader>fb", function() require("telescope.builtin").buffers() end, desc = "Find Buffers" },
             { "<leader>fr", function() require("telescope.builtin").oldfiles() end, desc = "Find Recent Files" },
             { "<leader>fs", function() require("telescope.builtin").lsp_document_symbols() end, desc = "Find Symbols" },
+            { "<leader>fd", function() require("telescope.builtin").diagnostics() end, desc = "Find Diagnostics" },
             { "<leader>fh", function() require("telescope.builtin").help_tags() end, desc = "Find Help Tags" },
         },
         config = function()

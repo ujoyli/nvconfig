@@ -34,13 +34,6 @@ return {
         },
         keys = {
             {
-                "<leader>?",
-                function()
-                    require("telescope.builtin").keymaps()
-                end,
-                desc = "查询快捷键列表 (Search Keymaps)",
-            },
-            {
                 "<leader><space>",
                 function()
                     require("which-key").show({ keys = "<leader>" })

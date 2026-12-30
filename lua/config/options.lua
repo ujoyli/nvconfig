@@ -46,6 +46,8 @@ opt.shiftwidth = 4                      -- 1 indent = 4 spaces
 opt.expandtab = true                    -- Expand tab to spaces
 opt.autoindent = true                   -- Copy indent from current line when starting new line
 opt.smartindent = true                  -- Smart autoindenting for new lines
+opt.list = true                         -- Show invisible whitespace characters
+opt.listchars = { tab = "» ", trail = "·", nbsp = "␣" }
 
 -- Search
 opt.ignorecase = true                   -- Ignore case in search patterns

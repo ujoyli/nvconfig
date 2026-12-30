@@ -28,7 +28,7 @@ map("n", "<leader>bd", "<cmd>bd<cr>", { desc = "Delete Buffer" })
 map("n", "<Esc>", "<cmd>nohlsearch<cr>", { desc = "Clear Highlight" })
 
 -- Stay in visual mode after indenting
-map("v", "<", "<g", { desc = "Indent Left" })
+map("v", "<", "<gv", { desc = "Indent Left" })
 map("v", ">", ">gv", { desc = "Indent Right" })
 
 -- Move lines up and down in Visual mode

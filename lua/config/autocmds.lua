@@ -68,3 +68,15 @@ vim.api.nvim_create_autocmd("FileType", {
         vim.keymap.set("n", "q", "<cmd>close<cr>", { buffer = event.buf, silent = true })
     end,
 })
+
+-- Use 2-space indentation with spaces instead of tabs for C++
+vim.api.nvim_create_autocmd("FileType", {
+    group = create_augroup("cpp_indent"),
+    pattern = { "cpp" },
+    callback = function(event)
+        vim.bo[event.buf].expandtab = true
+        vim.bo[event.buf].tabstop = 2
+        vim.bo[event.buf].shiftwidth = 2
+        vim.bo[event.buf].softtabstop = 2
+    end,
+})
